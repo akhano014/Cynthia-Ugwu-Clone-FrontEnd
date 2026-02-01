@@ -9,9 +9,10 @@ html,
 body {
   width: 100%;
   height: 100%;
+  overflow-x: hidden;
 }
 
-#mousemover{
+#mousemover {
   transition: all cubic-bezier(0.19, 1, 0.22, 1) 1s;
   width: 10px;
   height: 10px;
@@ -21,14 +22,15 @@ body {
   z-index: 99999;
 }
 
-.bounding{
+.bounding {
   width: fit-content;
   overflow: hidden;
 }
 
-.bounding .boundingelm{
+.bounding .boundingelm {
   transform: translateY(100%);
 }
+
 #main {
   width: 100%;
   background-color: black;
@@ -153,6 +155,7 @@ body {
   padding: 3.5vw 3vw;
   padding-right: 0;
   border-top: 1px solid #888;
+  /* overflow-x: hidden; */
 }
 
 .elements h1 {
@@ -166,11 +169,11 @@ body {
 }
 
 .elements img {
-  display: none;
+  opacity: 0;
   z-index: 999;
   height: 140%;
   position: absolute;
-
+  pointer-events: none;
 }
 
 #about {
@@ -248,7 +251,7 @@ body {
 }
 
 #footer-right {
-  display: flex; 
+  display: flex;
   gap: 30px;
 }
 
